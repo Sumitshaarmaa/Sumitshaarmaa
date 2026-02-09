@@ -1,16 +1,36 @@
-## Hi there 👋
+## Hi, I'm Sumit 👋
 
-<!--
-**Sumitshaarmaa/Sumitshaarmaa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science student  
+📊 Aspiring Data Analyst  
+📍 India
 
-Here are some ideas to get you started:
+I am building a strong foundation in data analytics by working on
+real-world datasets and hands-on projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔧 Skills & Tools
+- SQL (MySQL)
+- Python (Pandas, NumPy, Matplotlib, Seaborn, Plotly)
+- Excel (Pivot Tables, Lookups, Basic Dashboards)
+- Tableau Public
+- Data Cleaning & Exploratory Data Analysis
+
+---
+
+### 📌 Focus Areas
+- SQL-based data analysis
+- Excel and Tableau for reporting and dashboards
+- Building practical, insight-driven analytics projects
+
+---
+
+### 🎯 Goals
+- Become job-ready for Data Analyst / Business Analyst roles
+- Strengthen SQL, Excel, and visualization skills
+- Work on real-world business datasets
+
+---
+
+📫 *More projects coming soon…*
+
